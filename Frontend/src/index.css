@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  * {
+    @apply antialiased;
+  }
+
+  body {
+    @apply text-slate-100 bg-[#141414];
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  .markdown pre {
+    @apply overflow-x-auto rounded-2xl bg-[#0f0f0f] px-4 py-3 text-sm text-slate-100 shadow-inner;
+  }
+
+  .markdown code {
+    @apply rounded bg-white/10 px-1.5 py-0.5 text-[0.85em];
+  }
+
+  .markdown pre code {
+    @apply bg-transparent p-0 text-sm;
+  }
+
+  .markdown a {
+    @apply text-teal-700 underline decoration-teal-400/60 underline-offset-4;
+  }
+
+  .markdown ul {
+    @apply list-disc pl-5;
+  }
+
+  .markdown ol {
+    @apply list-decimal pl-5;
+  }
+}
+
+@layer utilities {}
